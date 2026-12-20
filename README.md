@@ -46,5 +46,3 @@ All six PNG files will be regenerated inside `charts/`.
 - Missing values in the dataset: **0**.
 - The data have numeric *measurements*. 
 - No causal conclusions are drawn from correlations.
-- The dashboard is a downloadable static PNG; no live interactive dashboard is claimed.
-- Files are ready for a repository named `CodeAlpha_DataVisualization`; 
